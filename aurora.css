@@ -1,6 +1,6 @@
 /* HEADER */
 .main-header {
-    background-color: rgb(155, 166, 183);
+    background-color: rgb(53, 65, 84);
     position: fixed;
     right: 0;
     left: 0;
@@ -14,7 +14,7 @@
 .main-header a{
     /* text project, contact, abt us in right */
    text-decoration: none;
-   color: #3a3d4e;
+   color: #dbdef1;
    padding: 10px;
    font-weight: bold;
    /* float: left; */
