@@ -222,3 +222,35 @@ h1, h2, h3 {
 nav, h4 {
     font-family: 'DM Sans', sans-serif;
 }
+
+.main-title {
+    /* ukuran line blink2 */
+    font-size: 34px;
+    /* font-weight: 600; */
+    min-width: 280px;
+}
+.main-title span {
+    position: relative;
+}
+
+.main-title span::before {
+    content: " Science";
+    color: rgb(63, 87, 55);
+    animation: words 20s infinite;
+}
+.main-title span::after {
+    content: "";
+    background-color: transparent;
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    border-left: 3px solid rgb(219, 207, 185);
+    right: -8;
+    animation: cursor 0.6s infinite;
+}
+
+@keyframes cursor {
+    to {
+        border-left: 3px solid black;
+    }
+}
