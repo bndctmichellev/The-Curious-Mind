@@ -97,7 +97,27 @@ nav {
   /* gap: 20px;               Jarak antara gambar dan teks di kanannya */
   margin-bottom: 25px;
 }
-
+.main-pic{
+        max-width:700px;
+        border-radius: 7px;
+    }
+.project{
+    margin: 10px;
+    border: 3px;
+    border-radius: 5px;
+    /* padding: 10px; */
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 0 10px gainsboro;
+    align-items: center;
+}
+.project img{
+    justify-content: center;
+    text-align: center;
+    padding: 7px;
+    margin: 3px;
+    border-radius: 7px;
+}
 
 
 /* FONTS */
@@ -124,6 +144,9 @@ nav, h4, p, li {
     font-size: 1vw;
     color: #273444;
 }
+.text-project{
+    font-size: 0.8vw;
+}
 
 @media (max-width: 1220px)  {
     .article-image {
@@ -135,6 +158,9 @@ nav, h4, p, li {
     }
     nav, h4, p, li {
         font-size: 1.5vw;
+    }
+    .main-pic{
+        max-width:45vw;
     }
 }
 @media (max-width: 620px) {
@@ -152,5 +178,8 @@ nav, h4, p, li {
     }
     .main-header {
         height: 7vw;
+    }
+    .main-pic{
+        max-width:45vw;
     }
 }

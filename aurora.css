@@ -96,6 +96,11 @@ nav {
   /* gap: 20px;               Jarak antara gambar dan teks di kanannya */
   margin-bottom: 25px;
 }
+.main-pic {
+    width: 700px;
+    justify-content: center;
+    border-radius: 7px;
+}
 
 /* FONTS */
 /* Main text */
@@ -133,6 +138,9 @@ nav, h4, p, li {
     nav, h4, p, li {
         font-size: 1.5vw;
     }
+    .main-pic{
+        max-width:45vw;
+    }
 }
 @media (max-width: 620px) {
     .table-of-contents{
@@ -149,5 +157,8 @@ nav, h4, p, li {
     }
     .main-header {
         height: 7vw;
+    }
+    .main-pic{
+        max-width: 45vw;
     }
 }
