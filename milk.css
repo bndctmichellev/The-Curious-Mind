@@ -36,6 +36,41 @@ nav {
 }
 
 
+/* TABLE OF CONTENT */
+/* TABLE OF CONTENT */
+.article-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    align-items: start;
+}
+.table-of-contents {
+    position: sticky;
+    top: 20px;
+    /* background: #E9DDC9; */
+    padding: 20px;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.table-of-contents ul {
+    list-style: none;
+    padding: 0;
+}
+.table-of-contents li {
+    margin: 15px 0;
+}
+.table-of-contents a {
+    color: #3a4232;
+    text-decoration: none;
+}
+.table-of-contents a:hover {
+    color: #B96F4D;
+}
+
+
 /* FONTS */
 /* Main text */
 body {
