@@ -37,7 +37,6 @@ nav {
 
 
 /* TABLE OF CONTENT */
-/* TABLE OF CONTENT */
 .article-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -68,6 +67,80 @@ nav {
 }
 .table-of-contents a:hover {
     color: #B96F4D;
+}
+
+
+/* BANNER */
+.banner{
+    width: 100%;
+    height: 600px;
+     background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.05)),
+    url(photo/360_F_2011925185_h8lbyJFP5S1gCtkkCN2CMtelcKTGohBa\ \(1\).jpg); /* Ganti dengan nama file fotomu */
+    
+  background-size: cover;      /* Membuat foto memenuhi kotak tanpa gepeng */
+  background-position: center; /* Fokus foto tetap di tengah */
+  
+  /* Mengatur posisi teks judul di dalam foto */
+  display: flex;
+  align-items: center;         /* Posisi vertikal di tengah */
+}
+.banner-content h1 {
+    font-size: 3.5vw;
+    color: whitesmoke;
+    margin-top: 100px;
+    margin-left: 3vw;
+}
+
+
+/* MAIN ARTICLE */
+.article-content {
+    min-width: 0;
+    line-height: 1.8;
+}
+.article-image {
+    /* float: left; */
+    width: 220px;
+    height: 150px;
+    margin: 0 25px 15px 0;
+    border-radius: 5px;
+    display: block;
+    object-fit: cover;
+}
+/* .article-imageptr {
+    width: 150px;
+    height: 220px;
+    margin: 0 25px 15px 0;
+    border-radius: 5px;
+    display: block;
+    object-fit: cover;
+} */
+.image-text-row {
+  display: flex;
+  align-items: flex-start; /* Teks mulai sejajar dari bagian atas gambar */
+  /* gap: 20px;               Jarak antara gambar dan teks di kanannya */
+  margin-bottom: 25px;
+}
+.main-pic{
+        max-width:600px;
+        border-radius: 7px;
+    }
+.project{
+    margin: 10px;
+    border: 3px;
+    border-radius: 5px;
+    /* padding: 10px; */
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 0 10px gainsboro;
+    align-items: center;
+}
+.project img{
+    justify-content: center;
+    text-align: center;
+    padding: 7px;
+    margin: 3px;
+    border-radius: 7px;
 }
 
 
