@@ -107,6 +107,10 @@ nav {
     display: block;
     object-fit: cover;
 }
+.potrait-image{
+    width: 250px;
+    height: 350px;
+}
 /* .article-imageptr {
     width: 150px;
     height: 220px;
