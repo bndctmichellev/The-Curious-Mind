@@ -157,18 +157,18 @@ body {
 ;
 }
 /* Headings */
-h1, h2, h3 {
+h1, h2 {
     font-family: 'Playfair Display', serif;
-    color: #2B231D;
+    color: #6e5d4f;
 }
 /* Logo */
 .logo {
     font-family: 'Playfair Display', serif;
 }
 /* Navigation */
-nav, h4, p, li {
+nav, h3, h4, p, li {
     font-family: 'DM Sans', sans-serif;
-    color: #3F3731;
+    color: #64564b;
 }
 .sub-table {
     font-size: 1vw;
@@ -186,6 +186,10 @@ nav, h4, p, li {
     nav, h4, p, li {
         font-size: 1.5vw;
     }
+    .potrait-image{
+        max-width: 75px;
+        max-height: 120px;
+}
 }
 @media (max-width: 620px) {
     .table-of-contents{
@@ -203,4 +207,8 @@ nav, h4, p, li {
     .main-header {
         height: 7vw;
     }
+    .potrait-image{
+        max-width: 40px;
+        max-height: 75px;
+}
 }
