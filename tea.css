@@ -164,3 +164,15 @@ nav, h4, li {
         max-width:45vw;
     }
 }
+@media (max-width: 440px) {
+    aside {
+        display: none;
+    }
+    .article-layout {
+        display: block;
+        padding: 0 20px;
+  }
+    .article-content {
+        width: 100%;
+    }
+}

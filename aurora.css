@@ -65,7 +65,7 @@ nav {
     text-decoration: none;
 }
 .table-of-contents a:hover {
-    color: #B96F4D;
+    color: #5988c9;
 }
 
 /* MAIN ARTICLE */
@@ -160,5 +160,17 @@ nav, h4, p, li {
     }
     .main-pic{
         max-width: 45vw;
+    }
+}
+@media (max-width: 440px) {
+    aside {
+        display: none;
+    }
+    .article-layout {
+        display: block;
+        padding: 0 20px;
+  }
+    .article-content {
+        width: 100%;
     }
 }

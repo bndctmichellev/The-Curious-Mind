@@ -245,6 +245,18 @@ nav, h4, p, li {
         max-height: 130px;
     }
 }
+@media (max-width: 440px) {
+    aside {
+        display: none;
+    }
+    .article-layout {
+        display: block;
+        padding: 0 20px;
+  }
+    .article-content {
+        width: 100%;
+    }
+}
 @media (max-width: 380px) {
     .potrait-image {
         max-width: 60px;
