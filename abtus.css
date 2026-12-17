@@ -228,7 +228,7 @@ body {
   background-color: #423224;
 }
 
-/* Footer */
+/* Footer
 .site-footer {
   background-color: #d6c8b4;
   padding: 50px 60px 25px;
@@ -241,7 +241,7 @@ body {
   display: grid;
   grid-template-columns: 1.8fr 1.4fr 1.5fr;
   gap: 40px;
-}
+} */
 
 /* .footer-col h3,
 .footer-col h4 {
