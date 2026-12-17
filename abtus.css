@@ -1,0 +1,318 @@
+.main-header {
+    background-color: rgb(219, 207, 185);
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    /* bottom: 0; */
+    height: 50px;
+    /* add s-index after adding slider to see the difference */
+    z-index: 100;
+    /* box-shadow: 0px 0px 50px gainsboro; */
+}
+.title {
+    text-align: left;
+   color: rgb(63, 87, 55);
+   position: absolute;
+   /* left: 10px; */
+   padding: 0;
+   /* width: px; */
+   margin: 14px 30px 0px;
+}
+nav {
+   position: absolute;
+   right: 0;
+   margin: 14px 30px 0px;
+   /* display: flex; */
+}
+.main-header a{
+    /* text project, contact, abt us in right */
+   text-decoration: none;
+   color: rgb(63, 87, 55);
+   padding: 10px;
+   font-weight: bold;
+   /* float: left; */
+}
+
+
+/* FONTS */
+/* Main text */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: rgb(247, 242, 235);
+}
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #60513a;
+}
+/* Logo */
+.logo {
+    font-family: 'Playfair Display', serif;
+}
+/* Navigation */
+nav, h4, p, li {
+    font-family: 'DM Sans', sans-serif;
+    color: #282e4b;
+}
+.sub-table {
+    font-size: 1vw;
+    color: #282e4b;
+}
+
+
+
+/* Reset & Warna Dasar */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3ecdf; /* Latar krem hangat seperti homepage */
+  color: #332b24;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #d6c8b4;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #4a3728;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4a3728;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* Hero Banner About Us */
+.about-hero {
+  background-color: #e6dccb;
+  padding: 70px 0;
+  text-align: center;
+  border-bottom: 1px solid rgba(74, 55, 40, 0.12);
+}
+
+.about-hero h1 {
+  margin: 0 0 12px;
+  font-size: 2.5rem;
+  color: #4a3728;
+}
+
+.about-hero .subtitle {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #6b533e;
+  font-style: italic;
+}
+
+/* Konten Utama */
+.about-main {
+  padding: 60px 0;
+}
+
+.story-section {
+  max-width: 780px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.story-section h2,
+.pillars-section h2 {
+  color: #4a3728;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.story-section p {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+/* 3 Kartu Pilar */
+.pillars-section {
+  margin-bottom: 65px;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.pillar-card {
+  background-color: #faf7f2;
+  padding: 30px 25px;
+  border-radius: 12px;
+  border: 1px solid rgba(74, 55, 40, 0.12);
+  box-shadow: 0 4px 12px rgba(74, 55, 40, 0.05);
+}
+
+.pillar-card h3 {
+  margin-top: 0;
+  color: #5a4634;
+  font-size: 1.25rem;
+}
+
+.pillar-card p {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  color: #4a3f35;
+}
+
+/* Kotak Profil Pembuat */
+.creator-box {
+  background-color: #e6dccb;
+  padding: 45px 50px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.creator-box h2 {
+  margin-top: 0;
+  color: #4a3728;
+  font-size: 1.7rem;
+}
+
+.creator-box p {
+  font-size: 1.02rem;
+  margin-bottom: 28px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #5a4634;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #423224;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #d6c8b4;
+  padding: 50px 60px 25px;
+  color: #332b24;
+}
+
+.footer-top {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+  display: grid;
+  grid-template-columns: 1.8fr 1.4fr 1.5fr;
+  gap: 40px;
+}
+
+/* .footer-col h3,
+.footer-col h4 {
+  margin-top: 0;
+  color: #4a3728;
+}
+
+.footer-col p {
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+
+.footer-col a {
+  color: #332b24;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+  color: #4a3728;
+}
+
+.fun-fact {
+  background-color: rgba(255, 255, 255, 0.35);
+  padding: 14px 16px;
+  border-radius: 8px;
+  border-left: 3px solid #5a4634;
+  font-size: 0.88rem !important;
+}
+
+.footer-bottom {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(74, 55, 40, 0.18);
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #4a3728;
+} */
+
+/* Responsif HP & Tablet */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 18px 25px;
+  }
+
+  .pillars-grid,
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .creator-box {
+    padding: 30px 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
