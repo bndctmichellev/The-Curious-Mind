@@ -1,0 +1,117 @@
+.main-header {
+    background-color: rgb(219, 207, 185);
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    /* bottom: 0; */
+    height: 50px;
+    /* add s-index after adding slider to see the difference */
+    z-index: 100;
+    /* box-shadow: 0px 0px 50px gainsboro; */
+}
+.title {
+    text-align: left;
+   color: rgb(63, 87, 55);
+   position: absolute;
+   /* left: 10px; */
+   padding: 0;
+   /* width: px; */
+   margin: 14px 30px 0px;
+}
+nav {
+   position: absolute;
+   right: 0;
+   margin: 14px 30px 0px;
+   /* display: flex; */
+}
+.main-header a{
+    /* text project, contact, abt us in right */
+   text-decoration: none;
+   color: rgb(63, 87, 55);
+   padding: 10px;
+   font-weight: bold;
+   /* float: left; */
+}
+
+
+.main-content {
+    margin: 10%;
+    padding-bottom: 5%;
+    left: 0;
+    right: 0;
+}
+.content {
+    /* margin-left: 10%; */
+    max-width: 100%;
+    border-radius: 10px;
+}
+article {
+    max-width: 100%;
+}
+.article-title {
+    text-align: center;
+    font-size: 25px;
+    margin: 50px 0 30px;
+    color: rgb(63,87,55);
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Membuat 3 kolom yang lebarnya sama persis */
+    gap: 25px;                             /* Jarak antar kartu yang seragam */
+    max-width: 1100px;                     /* Supaya tidak terlalu melebar di layar besar */
+    margin: 0 auto; 
+}
+.project {
+    margin: 10px;
+    border-bottom: 10px solid #B96F4D;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 0 10px gainsboro;
+}
+.project-title {
+    color: rgb(71, 61, 41);
+    text-decoration: none;
+}
+.project-description {
+    color: rgb(57, 49, 32);
+    text-decoration: none;
+    text-align: center;
+    font-size: 1.1vw;
+}
+.project-link {
+    text-decoration: none;
+    display: flex;
+    color: rgb(57, 49, 32);
+    flex: 1;
+    border-radius: 5px;
+}
+
+
+/* FONTS */
+/* Main text */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: rgb(247, 242, 235);
+}
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #60513a;
+}
+/* Logo */
+.logo {
+    font-family: 'Playfair Display', serif;
+}
+/* Navigation */
+nav, h4, p, li {
+    font-family: 'DM Sans', sans-serif;
+    color: #282e4b;
+}
+.sub-table {
+    font-size: 1vw;
+    color: #282e4b;
+}

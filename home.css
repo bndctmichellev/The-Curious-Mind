@@ -41,6 +41,7 @@ nav {
     background-size: auto;
     left: 0;
     right: 0;
+    padding-bottom: 20px;
 }
 .jumbotron {
     /* padding: 20px; */
@@ -244,6 +245,7 @@ article {
 /* Main text */
 body {
     font-family: 'DM Sans', sans-serif;
+    margin: 0;
 }
 
 /* Headings */
@@ -291,4 +293,32 @@ nav, h4 {
     to {
         border-left: 3px solid black;
     }
+}
+
+.part {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr;
+    gap: 60px;
+    margin-bottom: 35px;                           /* Jarak antar kartu yang seragam */
+    max-width: 1100px;                     /* Supaya tidak terlalu melebar di layar besar */
+    margin: 0 auto; 
+}
+.topic a, p{
+    color: #683d29;
+    text-decoration: none;
+}
+.subclass h2 {
+    color: #452313;
+}
+footer {
+    background-color: rgb(235, 211, 185);
+    padding: 50px 80px 25px;
+}
+.bottom { /* Pembungkus credit & copyright */
+  border-top: 1px solid rgba(74, 55, 40, 0.15);
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between; /* Credit di kiri, Copyright di kanan */
+  font-size: 0.85rem;
+  color: #4a3728;
 }
